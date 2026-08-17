@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f0eb">
+  <title>Only for Martina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="music" src="confession.mp3" preload="auto" loop></audio>
+
+  <div class="site">
+    <div class="ambient"></div>
+    <div class="grain"></div>
+
+    <header class="topbar">
+      <button class="menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="brand">M</div>
+    </header>
+
+    <main>
+      <!-- 01 -->
+      <section class="screen active" data-screen="0">
+        <div class="bouquet"></div>
+        <div class="content opening-content">
+          <p class="kicker">a little something, made quietly</p>
+          <h1><span>only for</span> Martina</h1>
+          <div class="heart">♡</div>
+          <p class="subtle">some things are better discovered slowly.</p>
+          <button class="enter-btn next" type="button">
+            <span>enter</span><span>→</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="screen" data-screen="1">
+        <div class="bouquet bouquet-soft"></div>
+        <div class="content words-content">
+          <p class="kicker">our little language</p>
+          <h2>words that belong to us</h2>
+          <div class="words">
+            <span class="word w1">Wala</span>
+            <span class="word w2">dearly ferly</span>
+            <span class="word w3">leave it to days</span>
+            <span class="word w4">i wish they became 1000</span>
+          </div>
+          <p class="bottom-thought">some words mean nothing to the world,<br>and everything to two people.</p>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="screen mystery" data-screen="2">
+        <div class="bouquet bouquet-mystery"></div>
+        <div class="content mystery-content">
+          <p class="kicker">do you remember?</p>
+          <h2>celecoxib</h2>
+          <div class="divider"></div>
+          <div class="question">?</div>
+          <p class="date-reveal">23.6.2026</p>
+          <p class="date-question">?</p>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section class="screen confession-screen" data-screen="3">
+        <div class="bouquet bouquet-confession"></div>
+        <div class="content confession-content">
+          <p class="kicker">if i could put it into words</p>
+          <div class="tiny-heart">♡</div>
+          <div class="confession-text">
+            <p>The first time you caught my eye,<br>it was not love at first sight.</p>
+            <p>Instead, a quiet curiosity was planted in my chest,<br>
+            and I knew it was only a matter of time before you sunk beneath my bones<br>
+            and nurtured this deep-seated familiarity into a love so fierce<br>
+            that I would question if I had ever been in love before.</p>
+          </div>
+          <div class="sound-mark" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <p class="final-line">Only for Martina.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="navigation">
+      <span class="counter"><b id="current">01</b> / 04</span>
+      <div class="dots">
+        <button class="dot active" data-go="0" aria-label="Page 1"></button>
+        <button class="dot" data-go="1" aria-label="Page 2"></button>
+        <button class="dot" data-go="2" aria-label="Page 3"></button>
+        <button class="dot" data-go="3" aria-label="Page 4"></button>
+      </div>
+      <div class="arrows">
+        <button id="prev" aria-label="Previous page">←</button>
+        <button id="next" aria-label="Next page">→</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
